@@ -271,7 +271,13 @@ flowchart TD
 
 ---
 
-## 📂 8. Recommended Workspace Directory Architecture
+## �️ 8. Screenshots
+
+See @context/screenshots.md
+
+---
+
+## 📂 9. Recommended Workspace Directory Architecture
 
 This Next.js layout employs a highly scaleable layout framework grouped into specific operational contexts:
 
